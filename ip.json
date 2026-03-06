@@ -1,0 +1,7 @@
+{
+    "ip": "192.168.1.100",
+    "dominio": "seu-servidor.playit.gg",
+    "ultima_atualizacao": "2024-01-15T10:30:00Z",
+    "status": "online",
+    "portas": [80, 443, 8080]
+}
